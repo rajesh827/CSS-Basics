@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  height: 100vh;
+  background: lightcoral;
+  padding: 20px;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background: lightgreen;
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+}
